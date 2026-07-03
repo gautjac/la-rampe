@@ -1,0 +1,10 @@
+# Xcode / xcodegen
+*.xcodeproj
+DerivedData/
+build/
+.DS_Store
+*.xcuserstate
+xcuserdata/
+
+# Generated project (run ./gen.sh to recreate)
+LaRampe.xcodeproj/
